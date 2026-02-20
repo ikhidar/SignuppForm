@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab 4: Sign Up Form</title>
+
+  <style>
+    fieldset { width: 600px; }
+    .status-bad { color: red; font-weight: bold; margin-left: 12px; }
+    .status-good { color: green; font-weight: bold; margin-left: 12px; }
+    #pwdError { color: red; font-weight: bold; margin-top: 8px; display: none; }
+    #pwdSuggestion { font-weight: bold; margin-left: 12px; }
+    label { display:inline-block; width: 150px; }
+  </style>
+</head>
+
+<body>
+  <h1>Sign Up Form</h1>
+
+  <fieldset>
+    <legend>Sign Up</legend>
+
+    <div><label>First Name:</label><input type="text" /></div>
+    <div><label>Last Name:</label><input type="text" /></div>
+    <div><label>Email:</label><input type="text" /></div>
+
+    <br>
+
+    <div><label>Zip Code:</label><input id="zipCode" type="text" /></div>
+
+    <div><label>City:</label><span id="city"></span></div>
+    <div><label>Latitude:</label><span id="latitude"></span></div>
+    <div><label>Longitude:</label><span id="longitude"></span></div>
+
+    <br>
+
+    <div>
+      <label>State:</label>
+      <select id="state">
+        <option value="">Select State</option>
+      </select>
+    </div>
+
+    <div>
+      <label>Select a County:</label>
+      <select id="county">
+        <option value="">Select County</option>
+      </select>
+    </div>
+
+    <br>
+
+    <div>
+      <label>Desired Username:</label>
+      <input id="username" type="text" />
+      <span id="usernameMsg"></span>
+    </div>
+
+    <br>
+
+    <div>
+      <label>Password:</label>
+      <input id="password" type="password" />
+      <span id="pwdSuggestion"></span>
+    </div>
+
+    <div>
+      <label>Type Password Again:</label>
+      <input id="password2" type="password" />
+    </div>
+
+    <br>
+
+    <input id="signupBtn" type="submit" value="Sign up!" />
+    <div id="pwdError">Password must be at least 6 characters.</div>
+  </fieldset>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
